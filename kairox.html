@@ -22,10 +22,19 @@ h1 span{display:block;color:#777}
 .label{font-size:.68rem;letter-spacing:.22em;color:#777;text-transform:uppercase;font-weight:700}
 .manifesto h2{font-size:clamp(2.2rem,5.5vw,5rem);line-height:.98;letter-spacing:-.065em;margin-top:18px}
 .copy{max-width:610px;padding-top:8px}.copy p{font-size:1.03rem;color:#aaa}.copy p+p{margin-top:22px}
+.partner-callout{margin:0 0 78px;padding:clamp(26px,5vw,54px);border:1px solid #333;background:radial-gradient(ellipse at 100% 0%,rgba(255,255,255,.07),transparent 48%),linear-gradient(135deg,#151515,#0b0b0b 72%);display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px;position:relative;overflow:hidden}
+.partner-callout:before{content:"";position:absolute;left:0;top:0;width:54px;height:1px;background:#ddd}
+.partner-copy{max-width:700px;position:relative;z-index:1}
+.partner-eyebrow{font-size:.67rem;letter-spacing:.2em;color:#999;text-transform:uppercase;font-weight:700}
+.partner-callout h2{font-size:clamp(1.8rem,4vw,3.2rem);line-height:1;letter-spacing:-.06em;margin:16px 0}
+.partner-callout p{max-width:620px;color:#aaa;font-size:.96rem}
+.partner-cta{display:inline-flex;align-items:center;justify-content:center;gap:14px;white-space:nowrap;padding:16px 20px;border:1px solid #777;background:#f1f1f1;color:#090909;font-size:.76rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;transition:background .2s,border-color .2s,transform .2s;position:relative;z-index:1}
+.partner-cta:hover{background:#fff;border-color:#fff;transform:translateY(-2px)}
+.partner-cta span{font-size:1.1rem}
 .principles{border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding:28px 0 70px;gap:20px}
 .principle small{display:block;color:#777;letter-spacing:.15em;font-size:.67rem;margin-bottom:10px}.principle strong{font-size:.95rem;font-weight:600}
 footer{border-top:1px solid var(--line);padding:24px 0 30px;color:#777;font-size:.73rem;display:flex;justify-content:space-between;gap:20px}
-@media(max-width:700px){.hero{min-height:78svh}.hero-content{padding:75px 0}.manifesto{grid-template-columns:1fr;gap:28px;padding:75px 0}.principles{grid-template-columns:1fr;gap:22px;padding-bottom:55px}footer{display:block}footer span{display:block;margin-top:7px}}
+@media(max-width:700px){.hero{min-height:78svh}.hero-content{padding:75px 0}.manifesto{grid-template-columns:1fr;gap:28px;padding:75px 0}.partner-callout{grid-template-columns:1fr;gap:24px;margin-bottom:58px;padding:28px 23px}.partner-cta{width:100%}.principles{grid-template-columns:1fr;gap:22px;padding-bottom:55px}footer{display:block}footer span{display:block;margin-top:7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -34,6 +43,14 @@ footer{border-top:1px solid var(--line);padding:24px 0 30px;color:#777;font-size
 <main>
 <section class="hero"><div class="hero-content"><p class="tag">Instituto Empresarial Kingsley</p><h1>Kairox<span>Studio.</span></h1><p class="intro">Um núcleo criativo onde ideias se transformam em projetos, mundos e experiências com identidade própria.</p><a class="scroll" href="#sobre">Conheça a Kairox</a></div></section>
 <section class="manifesto" id="sobre"><div><p class="label">01 / Nossa essência</p><h2>Criar.<br>Construir.<br>Transformar.</h2></div><div class="copy"><p>A Kairox Studio é o núcleo criativo do Instituto Empresarial Kingsley. Seu propósito é desenvolver projetos autorais com personalidade, visão e continuidade.</p><p>Reúne criação, tecnologia e imaginação para tirar ideias do papel e transformá-las em experiências próprias. Cada projeto nasce com sua identidade e cresce com planejamento, dedicação e evolução constante.</p></div></section>
+<section class="partner-callout" aria-labelledby="partnerTitle">
+<div class="partner-copy">
+<p class="partner-eyebrow">Uma iniciativa LinkStory · Kairox Studio</p>
+<h2 id="partnerTitle">Sua editora pode crescer com a gente.</h2>
+<p>Conheça o programa de Parceiros Oficiais LinkStory e envie sua candidatura para fazer parte da nossa rede de editoras e equipes criativas.</p>
+</div>
+<a class="partner-cta" href="https://linkstorysite.vercel.app/quero-ser-parceiro.html" target="_blank" rel="noopener noreferrer">Quero ser parceiro <span aria-hidden="true">↗</span></a>
+</section>
 <section class="principles" aria-label="Princípios da Kairox"><div class="principle"><small>01 — VISÃO</small><strong>Ideias com propósito.</strong></div><div class="principle"><small>02 — CRIAÇÃO</small><strong>Identidade em cada projeto.</strong></div><div class="principle"><small>03 — EVOLUÇÃO</small><strong>Construção a longo prazo.</strong></div></section>
 </main>
 <footer><span>© 2026 Kairox Studio</span><span>Instituto Empresarial Kingsley</span></footer>
